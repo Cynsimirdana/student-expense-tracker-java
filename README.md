@@ -18,8 +18,6 @@ An Object-Oriented personal finance and budget management application built in J
 
 \- \*\*Standalone Desktop Release:\*\* Packaged as a double-clickable executable `.jar` file with a native Windows Look \& Feel.
 
-\- Packaged as a standalone executable JAR with a native Windows Look \& Feel.
-
 
 
 \## How to Run
