@@ -1,4 +1,4 @@
-\#Student Expense \& Budget Tracker (Java)
+\# Student Expense \& Budget Tracker (Java)
 
 
 
@@ -6,7 +6,7 @@ An Object-Oriented personal finance and budget management application built in J
 
 
 
-\##Features
+\## Features
 
 \- \*\*Dual User Interfaces:\*\* Includes a desktop GUI (`ExpenseTrackerGUI.java`) built with Java Swing and a menu-driven CLI (`ExpenseTracker.java`).
 
@@ -20,7 +20,7 @@ An Object-Oriented personal finance and budget management application built in J
 
 
 
-\##How to Run
+\## How to Run
 
 1\. Open the project in \*\*Apache NetBeans\*\* (or compile via terminal: `javac src/\*.java`).
 
